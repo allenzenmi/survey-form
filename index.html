@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!-- saved from url=(0105)https://dlsud.edu20.org/files/11492455/Alcanse_Lab2.html?lmsauth=b787cbe95ad76e35f229f94be6d052a56cd78f12 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 40px 20px;
+            margin: 0;
+        }
+        .form-container {
+            max-width: 550px;
+            background: #1e293b;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid #334155;
+        }
+        h2 {
+            text-align: center;
+            color: #38bdf8;
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-size: 28px;
+            letter-spacing: -0.5px;
+        }
+        .form-group {
+            margin-bottom: 24px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+        input[type="text"],
+        input[type="number"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            background-color: #0f172a;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 15px;
+            color: #f8fafc;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+        }
+        textarea {
+            resize: vertical;
+            height: 110px;
+        }
+        .radio-checkbox-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            background: #111827;
+            padding: 10px 14px;
+            border-radius: 6px;
+            border: 1px solid #334155;
+        }
+        .radio-checkbox-group input {
+            margin: 0;
+            accent-color: #38bdf8;
+            cursor: pointer;
+        }
+        .radio-checkbox-group label {
+            display: inline;
+            margin-bottom: 0;
+            margin-left: 10px;
+            color: #e2e8f0;
+            cursor: pointer;
+            flex: 1;
+        }
+        .btn-container {
+            display: flex;
+            gap: 12px;
+            margin-top: 32px;
+        }
+        button {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        button[type="submit"] {
+            background-color: #38bdf8;
+            color: #0f172a;
+        }
+        button[type="submit"]:hover {
+            background-color: #7dd3fc;
+            transform: translateY(-1px);
+        }
+        button[type="reset"] {
+            background-color: transparent;
+            color: #94a3b8;
+            border: 1px solid #475569;
+        }
+        button[type="reset"]:hover {
+            background-color: rgba(241, 245, 249, 0.05);
+            color: #f1f5f9;
+            border-color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>User Feedback Survey</h2>
+    <form action="https://script.google.com/macros/s/AKfycbxJDDcW4Uxtz4S9-t3uNMYmqZmTRs32vjK9oWl3vM21LMZiR1yUcXeeImLykygY0ATW/exec" method="POST">
+        
+        <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="name" name="name" required="" placeholder="Full Name">
+        </div>
+        
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" required="" min="1" max="120" placeholder="Age">
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required="" placeholder="email@example.com">
+        </div>
+
+        <div class="form-group">
+            <label>Gender / Preferred Prefix</label>
+            <div class="radio-checkbox-group">
+                <input type="radio" id="male" name="gender" value="Male" required="">
+                <label for="male">Male</label>
+            </div>
+            <div class="radio-checkbox-group">
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+            <div class="radio-checkbox-group">
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other / Prefer not to say</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Interests / Topics of Interest (Select all that apply)</label>
+            <div class="radio-checkbox-group">
+                <input type="checkbox" id="tech" name="interests" value="Technology">
+                <label for="tech">Technology</label>
+            </div>
+            <div class="radio-checkbox-group">
+                <input type="checkbox" id="health" name="interests" value="Health">
+                <label for="health">Health &amp; Wellness</label>
+            </div>
+            <div class="radio-checkbox-group">
+                <input type="checkbox" id="education" name="interests" value="Education">
+                <label for="education">Education</label>
+            </div>
+            <div class="radio-checkbox-group">
+                <input type="checkbox" id="science" name="interests" value="Science">
+                <label for="science">Science</label>
+            </div>
+            <div class="radio-checkbox-group">
+                <input type="checkbox" id="mathematics" name="interests" value="Mathematics">
+                <label for="mathematics">Mathematics</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="satisfaction">How would you rate your overall experience?</label>
+            <select id="satisfaction" name="satisfaction" required="">
+                <option value="" disabled="" selected="">Choose an option</option>
+                <option value="Excellent">Excellent</option>
+                <option value="Good">Good</option>
+                <option value="Average">Average</option>
+                <option value="Poor">Poor</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="comments">Comments &amp; Additional Feedback</label>
+            <textarea id="comments" name="comments" placeholder="Type your suggestions here..."></textarea>
+        </div>
+
+        <div class="btn-container">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+</div>
+
+
+</body></html>
